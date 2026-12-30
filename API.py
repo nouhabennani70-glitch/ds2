@@ -6,9 +6,7 @@ URL_BASE = "https://countries.dev"
 CHAMPS = "name,alpha2Code,capital,region,population,area,flag"
 
 def normalizer_pays(pays):
-    """
-    Organizer les informations d'un pays dans un dictionnaire avec nos propres clés.
-    """
+
 
     return {
         "nom": pays.get("name", "Inconnu"),
@@ -21,9 +19,7 @@ def normalizer_pays(pays):
         }
 
 def recuperer_tt_pays():
-    """
-    Récupérer la liste de tous les pays depuis l'API.
-    """
+   
 
     url = URL_BASE + "/countries"
 
