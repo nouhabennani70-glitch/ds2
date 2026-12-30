@@ -38,6 +38,7 @@ def afficher():
     elements = charger()
     for element in elements:
         print("Nom :", element["nom"])
+        print("alpha2code" :", element["alpha2code"])
         print("Capitale :", element["capitale"])
         print("Continent :", element["continent"])
         print("Population :", element["population"])
