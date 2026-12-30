@@ -41,5 +41,4 @@ def afficher():
         print("Capitale :", element["capitale"])
         print("Continent :", element["continent"])
         print("Population :", element["population"])
-        print("Monnaie :", element["monnaie"])
         print("----------")
