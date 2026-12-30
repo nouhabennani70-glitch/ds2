@@ -36,19 +36,6 @@ Projet réalisé par :
 - [Assil Barboura] :produit.py
 
      
-       4. Organisation des fichiers
-
-Le projet est organisé de la manière suivante :
-
-
-ds2-master/
-- API.py          # Communication avec l'API Countries.dev
-- donnees.py      # Chargement, sauvegarde et gestion des pays
-- produit.py      # Programme principal et menu
-- pays.json       # Fichier de stockage des pays
-- test-API.py     # Tests de communication avec l'API
-- README.md       # Documentation du projet
-
 
    
   
