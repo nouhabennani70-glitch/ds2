@@ -19,7 +19,19 @@ def sauvegarder(pays):
 
 def ajouter(element):
     elements = charger()
+    if not element.get("code"):
+        print("Erreur : code du pays manquant.")
+        return
+        
+    for pays in elements:
+        if pays.get("code", "").upper() == element["code"].upper():
+            print("Ce pays existe déjà.")
+            return
+
     elements.append(element)
+
+    if sauvegarder(elements):
+        print("Pays ajouté avec succès.")
     sauvegarder(elements)
 
 def rechercher(nom):
