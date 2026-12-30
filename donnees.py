@@ -34,7 +34,7 @@ def afficher():
     elements = charger()
     for element in elements:
         print("Nom :", element["nom"])
-        print("code" :", element["code"])
+        print("code :", element["code"])
         print("Capitale :", element["capitale"])
         print("region :", element["region"])
         print("Population :", element["population"])
