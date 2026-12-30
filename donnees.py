@@ -2,7 +2,6 @@ import json
 
 FICHIER = "pays.json"
 
-
 def charger():
     try:
         with open(FICHIER, "r", encoding="utf-8") as f:
@@ -18,12 +17,10 @@ def sauvegarder(pays):
     with open(FICHIER, "w", encoding="utf-8") as f:
         json.dump(pays, f, ensure_ascii=False, indent=2)
 
-
 def ajouter(element):
     elements = charger()
     elements.append(element)
     sauvegarder(elements)
-
 
 def rechercher(nom):
     elements = charger()
@@ -31,7 +28,6 @@ def rechercher(nom):
         if element["nom"] == nom:
             return element
     return None
-
 
 
 def afficher():
