@@ -24,7 +24,7 @@ def ajouter(element):
         return
         
     for pays in elements:
-        if pays.get("code", "").upper() == element["code"].upper():
+        if pays.get("code", "").lower() == element["code"].lower():
             print("Ce pays existe déjà.")
             return
 
@@ -37,7 +37,7 @@ def ajouter(element):
 def rechercher(nom):
     elements = charger()
     for element in elements:
-        if element["nom"] == nom:
+        if element.get("nom", "").lower() == nom.lower(): 
             return element
     return None
 

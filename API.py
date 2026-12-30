@@ -27,20 +27,14 @@ def recuperer_tt_pays():
 
     response.raise_for_status()
 
-    try:
-        donnees = response.json()
-    except ValueError:
-        raise ValueError("La réponse de l'API n'est pas un JSON valide.")
+    donnees = response.json()
+    
 
     if not isinstance(donnees, list):
-        raise ValueError("La réponse de l'API n'est pas une liste .")
+        raise ValueError("Format des données incorrect.")
 
-    liste_pays = []
+    return [normalizer_pays(p) for p in donnees]
 
-    for element in donnees:
-        liste_pays.append(normalizer_pays(element))
-
-    return liste_pays
 
 def rechercher_pays_api(nom):
     nom = nom.strip()

@@ -1,0 +1,2252 @@
+[
+  {
+    "nom": "Afghanistan",
+    "code": "AF",
+    "capitale": "Kabul",
+    "region": "Asia",
+    "population": 40218234,
+    "superficie": 652230,
+    "drapeau": "🇦🇫"
+  },
+  {
+    "nom": "Åland Islands",
+    "code": "AX",
+    "capitale": "Mariehamn",
+    "region": "Europe",
+    "population": 28875,
+    "superficie": 1580,
+    "drapeau": "🇦🇽"
+  },
+  {
+    "nom": "Albania",
+    "code": "AL",
+    "capitale": "Tirana",
+    "region": "Europe",
+    "population": 2837743,
+    "superficie": 28748,
+    "drapeau": "🇦🇱"
+  },
+  {
+    "nom": "Algeria",
+    "code": "DZ",
+    "capitale": "Algiers",
+    "region": "Africa",
+    "population": 44700000,
+    "superficie": 2381741,
+    "drapeau": "🇩🇿"
+  },
+  {
+    "nom": "American Samoa",
+    "code": "AS",
+    "capitale": "Pago Pago",
+    "region": "Oceania",
+    "population": 55197,
+    "superficie": 199,
+    "drapeau": "🇦🇸"
+  },
+  {
+    "nom": "Andorra",
+    "code": "AD",
+    "capitale": "Andorra la Vella",
+    "region": "Europe",
+    "population": 77265,
+    "superficie": 468,
+    "drapeau": "🇦🇩"
+  },
+  {
+    "nom": "Angola",
+    "code": "AO",
+    "capitale": "Luanda",
+    "region": "Africa",
+    "population": 32866268,
+    "superficie": 1246700,
+    "drapeau": "🇦🇴"
+  },
+  {
+    "nom": "Anguilla",
+    "code": "AI",
+    "capitale": "The Valley",
+    "region": "Americas",
+    "population": 13452,
+    "superficie": 91,
+    "drapeau": "🇦🇮"
+  },
+  {
+    "nom": "Antarctica",
+    "code": "AQ",
+    "capitale": "Inconnu",
+    "region": "Polar",
+    "population": 1000,
+    "superficie": 14000000,
+    "drapeau": "🇦🇶"
+  },
+  {
+    "nom": "Antigua and Barbuda",
+    "code": "AG",
+    "capitale": "Saint John's",
+    "region": "Americas",
+    "population": 97928,
+    "superficie": 442,
+    "drapeau": "🇦🇬"
+  },
+  {
+    "nom": "Argentina",
+    "code": "AR",
+    "capitale": "Buenos Aires",
+    "region": "Americas",
+    "population": 45376763,
+    "superficie": 2780400,
+    "drapeau": "🇦🇷"
+  },
+  {
+    "nom": "Armenia",
+    "code": "AM",
+    "capitale": "Yerevan",
+    "region": "Asia",
+    "population": 2963234,
+    "superficie": 29743,
+    "drapeau": "🇦🇲"
+  },
+  {
+    "nom": "Aruba",
+    "code": "AW",
+    "capitale": "Oranjestad",
+    "region": "Americas",
+    "population": 106766,
+    "superficie": 180,
+    "drapeau": "🇦🇼"
+  },
+  {
+    "nom": "Australia",
+    "code": "AU",
+    "capitale": "Canberra",
+    "region": "Oceania",
+    "population": 25687041,
+    "superficie": 7692024,
+    "drapeau": "🇦🇺"
+  },
+  {
+    "nom": "Austria",
+    "code": "AT",
+    "capitale": "Vienna",
+    "region": "Europe",
+    "population": 8917205,
+    "superficie": 83871,
+    "drapeau": "🇦🇹"
+  },
+  {
+    "nom": "Azerbaijan",
+    "code": "AZ",
+    "capitale": "Baku",
+    "region": "Asia",
+    "population": 10110116,
+    "superficie": 86600,
+    "drapeau": "🇦🇿"
+  },
+  {
+    "nom": "Bahamas",
+    "code": "BS",
+    "capitale": "Nassau",
+    "region": "Americas",
+    "population": 393248,
+    "superficie": 13943,
+    "drapeau": "🇧🇸"
+  },
+  {
+    "nom": "Bahrain",
+    "code": "BH",
+    "capitale": "Manama",
+    "region": "Asia",
+    "population": 1701583,
+    "superficie": 765,
+    "drapeau": "🇧🇭"
+  },
+  {
+    "nom": "Bangladesh",
+    "code": "BD",
+    "capitale": "Dhaka",
+    "region": "Asia",
+    "population": 164689383,
+    "superficie": 147570,
+    "drapeau": "🇧🇩"
+  },
+  {
+    "nom": "Barbados",
+    "code": "BB",
+    "capitale": "Bridgetown",
+    "region": "Americas",
+    "population": 287371,
+    "superficie": 430,
+    "drapeau": "🇧🇧"
+  },
+  {
+    "nom": "Belarus",
+    "code": "BY",
+    "capitale": "Minsk",
+    "region": "Europe",
+    "population": 9398861,
+    "superficie": 207600,
+    "drapeau": "🇧🇾"
+  },
+  {
+    "nom": "Belgium",
+    "code": "BE",
+    "capitale": "Brussels",
+    "region": "Europe",
+    "population": 11555997,
+    "superficie": 30528,
+    "drapeau": "🇧🇪"
+  },
+  {
+    "nom": "Belize",
+    "code": "BZ",
+    "capitale": "Belmopan",
+    "region": "Americas",
+    "population": 397621,
+    "superficie": 22966,
+    "drapeau": "🇧🇿"
+  },
+  {
+    "nom": "Benin",
+    "code": "BJ",
+    "capitale": "Porto-Novo",
+    "region": "Africa",
+    "population": 12123198,
+    "superficie": 112622,
+    "drapeau": "🇧🇯"
+  },
+  {
+    "nom": "Bermuda",
+    "code": "BM",
+    "capitale": "Hamilton",
+    "region": "Americas",
+    "population": 63903,
+    "superficie": 54,
+    "drapeau": "🇧🇲"
+  },
+  {
+    "nom": "Bhutan",
+    "code": "BT",
+    "capitale": "Thimphu",
+    "region": "Asia",
+    "population": 771612,
+    "superficie": 38394,
+    "drapeau": "🇧🇹"
+  },
+  {
+    "nom": "Bolivia (Plurinational State of)",
+    "code": "BO",
+    "capitale": "Sucre",
+    "region": "Americas",
+    "population": 11673029,
+    "superficie": 1098581,
+    "drapeau": "🇧🇴"
+  },
+  {
+    "nom": "Bonaire, Sint Eustatius and Saba",
+    "code": "BQ",
+    "capitale": "Kralendijk",
+    "region": "Americas",
+    "population": 17408,
+    "superficie": 294,
+    "drapeau": "🇧🇶"
+  },
+  {
+    "nom": "Bosnia and Herzegovina",
+    "code": "BA",
+    "capitale": "Sarajevo",
+    "region": "Europe",
+    "population": 3280815,
+    "superficie": 51209,
+    "drapeau": "🇧🇦"
+  },
+  {
+    "nom": "Botswana",
+    "code": "BW",
+    "capitale": "Gaborone",
+    "region": "Africa",
+    "population": 2351625,
+    "superficie": 582000,
+    "drapeau": "🇧🇼"
+  },
+  {
+    "nom": "Bouvet Island",
+    "code": "BV",
+    "capitale": "Inconnu",
+    "region": "Antarctic Ocean",
+    "population": 0,
+    "superficie": 49,
+    "drapeau": "🇧🇻"
+  },
+  {
+    "nom": "Brazil",
+    "code": "BR",
+    "capitale": "Brasília",
+    "region": "Americas",
+    "population": 212559409,
+    "superficie": 8515767,
+    "drapeau": "🇧🇷"
+  },
+  {
+    "nom": "British Indian Ocean Territory",
+    "code": "IO",
+    "capitale": "Diego Garcia",
+    "region": "Africa",
+    "population": 3000,
+    "superficie": 60,
+    "drapeau": "🇮🇴"
+  },
+  {
+    "nom": "United States Minor Outlying Islands",
+    "code": "UM",
+    "capitale": "Inconnu",
+    "region": "Americas",
+    "population": 300,
+    "superficie": 0,
+    "drapeau": "🇺🇲"
+  },
+  {
+    "nom": "Virgin Islands (British)",
+    "code": "VG",
+    "capitale": "Road Town",
+    "region": "Americas",
+    "population": 30237,
+    "superficie": 151,
+    "drapeau": "🇻🇬"
+  },
+  {
+    "nom": "Virgin Islands (U.S.)",
+    "code": "VI",
+    "capitale": "Charlotte Amalie",
+    "region": "Americas",
+    "population": 106290,
+    "superficie": 346.36,
+    "drapeau": "🇻🇮"
+  },
+  {
+    "nom": "Brunei Darussalam",
+    "code": "BN",
+    "capitale": "Bandar Seri Begawan",
+    "region": "Asia",
+    "population": 437483,
+    "superficie": 5765,
+    "drapeau": "🇧🇳"
+  },
+  {
+    "nom": "Bulgaria",
+    "code": "BG",
+    "capitale": "Sofia",
+    "region": "Europe",
+    "population": 6927288,
+    "superficie": 110879,
+    "drapeau": "🇧🇬"
+  },
+  {
+    "nom": "Burkina Faso",
+    "code": "BF",
+    "capitale": "Ouagadougou",
+    "region": "Africa",
+    "population": 20903278,
+    "superficie": 272967,
+    "drapeau": "🇧🇫"
+  },
+  {
+    "nom": "Burundi",
+    "code": "BI",
+    "capitale": "Gitega",
+    "region": "Africa",
+    "population": 11890781,
+    "superficie": 27834,
+    "drapeau": "🇧🇮"
+  },
+  {
+    "nom": "Cambodia",
+    "code": "KH",
+    "capitale": "Phnom Penh",
+    "region": "Asia",
+    "population": 16718971,
+    "superficie": 181035,
+    "drapeau": "🇰🇭"
+  },
+  {
+    "nom": "Cameroon",
+    "code": "CM",
+    "capitale": "Yaoundé",
+    "region": "Africa",
+    "population": 26545864,
+    "superficie": 475442,
+    "drapeau": "🇨🇲"
+  },
+  {
+    "nom": "Canada",
+    "code": "CA",
+    "capitale": "Ottawa",
+    "region": "Americas",
+    "population": 38005238,
+    "superficie": 9984670,
+    "drapeau": "🇨🇦"
+  },
+  {
+    "nom": "Cabo Verde",
+    "code": "CV",
+    "capitale": "Praia",
+    "region": "Africa",
+    "population": 555988,
+    "superficie": 4033,
+    "drapeau": "🇨🇻"
+  },
+  {
+    "nom": "Cayman Islands",
+    "code": "KY",
+    "capitale": "George Town",
+    "region": "Americas",
+    "population": 65720,
+    "superficie": 264,
+    "drapeau": "🇰🇾"
+  },
+  {
+    "nom": "Central African Republic",
+    "code": "CF",
+    "capitale": "Bangui",
+    "region": "Africa",
+    "population": 4829764,
+    "superficie": 622984,
+    "drapeau": "🇨🇫"
+  },
+  {
+    "nom": "Chad",
+    "code": "TD",
+    "capitale": "N'Djamena",
+    "region": "Africa",
+    "population": 16425859,
+    "superficie": 1284000,
+    "drapeau": "🇹🇩"
+  },
+  {
+    "nom": "Chile",
+    "code": "CL",
+    "capitale": "Santiago",
+    "region": "Americas",
+    "population": 19116209,
+    "superficie": 756102,
+    "drapeau": "🇨🇱"
+  },
+  {
+    "nom": "China",
+    "code": "CN",
+    "capitale": "Beijing",
+    "region": "Asia",
+    "population": 1402112000,
+    "superficie": 9640011,
+    "drapeau": "🇨🇳"
+  },
+  {
+    "nom": "Christmas Island",
+    "code": "CX",
+    "capitale": "Flying Fish Cove",
+    "region": "Oceania",
+    "population": 2072,
+    "superficie": 135,
+    "drapeau": "🇨🇽"
+  },
+  {
+    "nom": "Cocos (Keeling) Islands",
+    "code": "CC",
+    "capitale": "West Island",
+    "region": "Oceania",
+    "population": 550,
+    "superficie": 14,
+    "drapeau": "🇨🇨"
+  },
+  {
+    "nom": "Colombia",
+    "code": "CO",
+    "capitale": "Bogotá",
+    "region": "Americas",
+    "population": 50882884,
+    "superficie": 1141748,
+    "drapeau": "🇨🇴"
+  },
+  {
+    "nom": "Comoros",
+    "code": "KM",
+    "capitale": "Moroni",
+    "region": "Africa",
+    "population": 869595,
+    "superficie": 1862,
+    "drapeau": "🇰🇲"
+  },
+  {
+    "nom": "Congo",
+    "code": "CG",
+    "capitale": "Brazzaville",
+    "region": "Africa",
+    "population": 5518092,
+    "superficie": 342000,
+    "drapeau": "🇨🇬"
+  },
+  {
+    "nom": "Congo (Democratic Republic of the)",
+    "code": "CD",
+    "capitale": "Kinshasa",
+    "region": "Africa",
+    "population": 89561404,
+    "superficie": 2344858,
+    "drapeau": "🇨🇩"
+  },
+  {
+    "nom": "Cook Islands",
+    "code": "CK",
+    "capitale": "Avarua",
+    "region": "Oceania",
+    "population": 18100,
+    "superficie": 236,
+    "drapeau": "🇨🇰"
+  },
+  {
+    "nom": "Costa Rica",
+    "code": "CR",
+    "capitale": "San José",
+    "region": "Americas",
+    "population": 5094114,
+    "superficie": 51100,
+    "drapeau": "🇨🇷"
+  },
+  {
+    "nom": "Croatia",
+    "code": "HR",
+    "capitale": "Zagreb",
+    "region": "Europe",
+    "population": 4047200,
+    "superficie": 56594,
+    "drapeau": "🇭🇷"
+  },
+  {
+    "nom": "Cuba",
+    "code": "CU",
+    "capitale": "Havana",
+    "region": "Americas",
+    "population": 11326616,
+    "superficie": 109884,
+    "drapeau": "🇨🇺"
+  },
+  {
+    "nom": "Curaçao",
+    "code": "CW",
+    "capitale": "Willemstad",
+    "region": "Americas",
+    "population": 155014,
+    "superficie": 444,
+    "drapeau": "🇨🇼"
+  },
+  {
+    "nom": "Cyprus",
+    "code": "CY",
+    "capitale": "Nicosia",
+    "region": "Europe",
+    "population": 1207361,
+    "superficie": 9251,
+    "drapeau": "🇨🇾"
+  },
+  {
+    "nom": "Czech Republic",
+    "code": "CZ",
+    "capitale": "Prague",
+    "region": "Europe",
+    "population": 10698896,
+    "superficie": 78865,
+    "drapeau": "🇨🇿"
+  },
+  {
+    "nom": "Denmark",
+    "code": "DK",
+    "capitale": "Copenhagen",
+    "region": "Europe",
+    "population": 5831404,
+    "superficie": 43094,
+    "drapeau": "🇩🇰"
+  },
+  {
+    "nom": "Djibouti",
+    "code": "DJ",
+    "capitale": "Djibouti",
+    "region": "Africa",
+    "population": 988002,
+    "superficie": 23200,
+    "drapeau": "🇩🇯"
+  },
+  {
+    "nom": "Dominica",
+    "code": "DM",
+    "capitale": "Roseau",
+    "region": "Americas",
+    "population": 71991,
+    "superficie": 751,
+    "drapeau": "🇩🇲"
+  },
+  {
+    "nom": "Dominican Republic",
+    "code": "DO",
+    "capitale": "Santo Domingo",
+    "region": "Americas",
+    "population": 10847904,
+    "superficie": 48671,
+    "drapeau": "🇩🇴"
+  },
+  {
+    "nom": "Ecuador",
+    "code": "EC",
+    "capitale": "Quito",
+    "region": "Americas",
+    "population": 17643060,
+    "superficie": 276841,
+    "drapeau": "🇪🇨"
+  },
+  {
+    "nom": "Egypt",
+    "code": "EG",
+    "capitale": "Cairo",
+    "region": "Africa",
+    "population": 102334403,
+    "superficie": 1002450,
+    "drapeau": "🇪🇬"
+  },
+  {
+    "nom": "El Salvador",
+    "code": "SV",
+    "capitale": "San Salvador",
+    "region": "Americas",
+    "population": 6486201,
+    "superficie": 21041,
+    "drapeau": "🇸🇻"
+  },
+  {
+    "nom": "Equatorial Guinea",
+    "code": "GQ",
+    "capitale": "Malabo",
+    "region": "Africa",
+    "population": 1402985,
+    "superficie": 28051,
+    "drapeau": "🇬🇶"
+  },
+  {
+    "nom": "Eritrea",
+    "code": "ER",
+    "capitale": "Asmara",
+    "region": "Africa",
+    "population": 5352000,
+    "superficie": 117600,
+    "drapeau": "🇪🇷"
+  },
+  {
+    "nom": "Estonia",
+    "code": "EE",
+    "capitale": "Tallinn",
+    "region": "Europe",
+    "population": 1331057,
+    "superficie": 45227,
+    "drapeau": "🇪🇪"
+  },
+  {
+    "nom": "Ethiopia",
+    "code": "ET",
+    "capitale": "Addis Ababa",
+    "region": "Africa",
+    "population": 114963583,
+    "superficie": 1104300,
+    "drapeau": "🇪🇹"
+  },
+  {
+    "nom": "Falkland Islands (Malvinas)",
+    "code": "FK",
+    "capitale": "Stanley",
+    "region": "Americas",
+    "population": 2563,
+    "superficie": 12173,
+    "drapeau": "🇫🇰"
+  },
+  {
+    "nom": "Faroe Islands",
+    "code": "FO",
+    "capitale": "Tórshavn",
+    "region": "Europe",
+    "population": 48865,
+    "superficie": 1393,
+    "drapeau": "🇫🇴"
+  },
+  {
+    "nom": "Fiji",
+    "code": "FJ",
+    "capitale": "Suva",
+    "region": "Oceania",
+    "population": 896444,
+    "superficie": 18272,
+    "drapeau": "🇫🇯"
+  },
+  {
+    "nom": "Finland",
+    "code": "FI",
+    "capitale": "Helsinki",
+    "region": "Europe",
+    "population": 5530719,
+    "superficie": 338424,
+    "drapeau": "🇫🇮"
+  },
+  {
+    "nom": "France",
+    "code": "FR",
+    "capitale": "Paris",
+    "region": "Europe",
+    "population": 67391582,
+    "superficie": 640679,
+    "drapeau": "🇫🇷"
+  },
+  {
+    "nom": "French Guiana",
+    "code": "GF",
+    "capitale": "Cayenne",
+    "region": "Americas",
+    "population": 254541,
+    "superficie": 0,
+    "drapeau": "🇬🇫"
+  },
+  {
+    "nom": "French Polynesia",
+    "code": "PF",
+    "capitale": "Papeetē",
+    "region": "Oceania",
+    "population": 280904,
+    "superficie": 4167,
+    "drapeau": "🇵🇫"
+  },
+  {
+    "nom": "French Southern Territories",
+    "code": "TF",
+    "capitale": "Port-aux-Français",
+    "region": "Africa",
+    "population": 140,
+    "superficie": 7747,
+    "drapeau": "🇹🇫"
+  },
+  {
+    "nom": "Gabon",
+    "code": "GA",
+    "capitale": "Libreville",
+    "region": "Africa",
+    "population": 2225728,
+    "superficie": 267668,
+    "drapeau": "🇬🇦"
+  },
+  {
+    "nom": "Gambia",
+    "code": "GM",
+    "capitale": "Banjul",
+    "region": "Africa",
+    "population": 2416664,
+    "superficie": 11295,
+    "drapeau": "🇬🇲"
+  },
+  {
+    "nom": "Georgia",
+    "code": "GE",
+    "capitale": "Tbilisi",
+    "region": "Asia",
+    "population": 3714000,
+    "superficie": 69700,
+    "drapeau": "🇬🇪"
+  },
+  {
+    "nom": "Germany",
+    "code": "DE",
+    "capitale": "Berlin",
+    "region": "Europe",
+    "population": 83240525,
+    "superficie": 357114,
+    "drapeau": "🇩🇪"
+  },
+  {
+    "nom": "Ghana",
+    "code": "GH",
+    "capitale": "Accra",
+    "region": "Africa",
+    "population": 31072945,
+    "superficie": 238533,
+    "drapeau": "🇬🇭"
+  },
+  {
+    "nom": "Gibraltar",
+    "code": "GI",
+    "capitale": "Gibraltar",
+    "region": "Europe",
+    "population": 33691,
+    "superficie": 6,
+    "drapeau": "🇬🇮"
+  },
+  {
+    "nom": "Greece",
+    "code": "GR",
+    "capitale": "Athens",
+    "region": "Europe",
+    "population": 10715549,
+    "superficie": 131990,
+    "drapeau": "🇬🇷"
+  },
+  {
+    "nom": "Greenland",
+    "code": "GL",
+    "capitale": "Nuuk",
+    "region": "Americas",
+    "population": 56367,
+    "superficie": 2166086,
+    "drapeau": "🇬🇱"
+  },
+  {
+    "nom": "Grenada",
+    "code": "GD",
+    "capitale": "St. George's",
+    "region": "Americas",
+    "population": 112519,
+    "superficie": 344,
+    "drapeau": "🇬🇩"
+  },
+  {
+    "nom": "Guadeloupe",
+    "code": "GP",
+    "capitale": "Basse-Terre",
+    "region": "Americas",
+    "population": 400132,
+    "superficie": 0,
+    "drapeau": "🇬🇵"
+  },
+  {
+    "nom": "Guam",
+    "code": "GU",
+    "capitale": "Hagåtña",
+    "region": "Oceania",
+    "population": 168783,
+    "superficie": 549,
+    "drapeau": "🇬🇺"
+  },
+  {
+    "nom": "Guatemala",
+    "code": "GT",
+    "capitale": "Guatemala City",
+    "region": "Americas",
+    "population": 16858333,
+    "superficie": 108889,
+    "drapeau": "🇬🇹"
+  },
+  {
+    "nom": "Guernsey",
+    "code": "GG",
+    "capitale": "St. Peter Port",
+    "region": "Europe",
+    "population": 62999,
+    "superficie": 78,
+    "drapeau": "🇬🇬"
+  },
+  {
+    "nom": "Guinea",
+    "code": "GN",
+    "capitale": "Conakry",
+    "region": "Africa",
+    "population": 13132792,
+    "superficie": 245857,
+    "drapeau": "🇬🇳"
+  },
+  {
+    "nom": "Guinea-Bissau",
+    "code": "GW",
+    "capitale": "Bissau",
+    "region": "Africa",
+    "population": 1967998,
+    "superficie": 36125,
+    "drapeau": "🇬🇼"
+  },
+  {
+    "nom": "Guyana",
+    "code": "GY",
+    "capitale": "Georgetown",
+    "region": "Americas",
+    "population": 786559,
+    "superficie": 214969,
+    "drapeau": "🇬🇾"
+  },
+  {
+    "nom": "Haiti",
+    "code": "HT",
+    "capitale": "Port-au-Prince",
+    "region": "Americas",
+    "population": 11402533,
+    "superficie": 27750,
+    "drapeau": "🇭🇹"
+  },
+  {
+    "nom": "Heard Island and McDonald Islands",
+    "code": "HM",
+    "capitale": "Inconnu",
+    "region": "Antarctic",
+    "population": 0,
+    "superficie": 412,
+    "drapeau": "🇭🇲"
+  },
+  {
+    "nom": "Vatican City",
+    "code": "VA",
+    "capitale": "Vatican City",
+    "region": "Europe",
+    "population": 451,
+    "superficie": 0.44,
+    "drapeau": "🇻🇦"
+  },
+  {
+    "nom": "Honduras",
+    "code": "HN",
+    "capitale": "Tegucigalpa",
+    "region": "Americas",
+    "population": 9904608,
+    "superficie": 112492,
+    "drapeau": "🇭🇳"
+  },
+  {
+    "nom": "Hungary",
+    "code": "HU",
+    "capitale": "Budapest",
+    "region": "Europe",
+    "population": 9749763,
+    "superficie": 93028,
+    "drapeau": "🇭🇺"
+  },
+  {
+    "nom": "Hong Kong",
+    "code": "HK",
+    "capitale": "City of Victoria",
+    "region": "Asia",
+    "population": 7481800,
+    "superficie": 1104,
+    "drapeau": "🇭🇰"
+  },
+  {
+    "nom": "Iceland",
+    "code": "IS",
+    "capitale": "Reykjavík",
+    "region": "Europe",
+    "population": 366425,
+    "superficie": 103000,
+    "drapeau": "🇮🇸"
+  },
+  {
+    "nom": "India",
+    "code": "IN",
+    "capitale": "New Delhi",
+    "region": "Asia",
+    "population": 1380004385,
+    "superficie": 3287590,
+    "drapeau": "🇮🇳"
+  },
+  {
+    "nom": "Indonesia",
+    "code": "ID",
+    "capitale": "Jakarta",
+    "region": "Asia",
+    "population": 273523621,
+    "superficie": 1904569,
+    "drapeau": "🇮🇩"
+  },
+  {
+    "nom": "Ivory Coast",
+    "code": "CI",
+    "capitale": "Yamoussoukro",
+    "region": "Africa",
+    "population": 26378275,
+    "superficie": 322463,
+    "drapeau": "🇨🇮"
+  },
+  {
+    "nom": "Iran (Islamic Republic of)",
+    "code": "IR",
+    "capitale": "Tehran",
+    "region": "Asia",
+    "population": 83992953,
+    "superficie": 1648195,
+    "drapeau": "🇮🇷"
+  },
+  {
+    "nom": "Iraq",
+    "code": "IQ",
+    "capitale": "Baghdad",
+    "region": "Asia",
+    "population": 40222503,
+    "superficie": 438317,
+    "drapeau": "🇮🇶"
+  },
+  {
+    "nom": "Ireland",
+    "code": "IE",
+    "capitale": "Dublin",
+    "region": "Europe",
+    "population": 4994724,
+    "superficie": 70273,
+    "drapeau": "🇮🇪"
+  },
+  {
+    "nom": "Isle of Man",
+    "code": "IM",
+    "capitale": "Douglas",
+    "region": "Europe",
+    "population": 85032,
+    "superficie": 572,
+    "drapeau": "🇮🇲"
+  },
+  {
+    "nom": "Israel",
+    "code": "IL",
+    "capitale": "Jerusalem",
+    "region": "Asia",
+    "population": 9216900,
+    "superficie": 20770,
+    "drapeau": "🇮🇱"
+  },
+  {
+    "nom": "Italy",
+    "code": "IT",
+    "capitale": "Rome",
+    "region": "Europe",
+    "population": 59554023,
+    "superficie": 301336,
+    "drapeau": "🇮🇹"
+  },
+  {
+    "nom": "Jamaica",
+    "code": "JM",
+    "capitale": "Kingston",
+    "region": "Americas",
+    "population": 2961161,
+    "superficie": 10991,
+    "drapeau": "🇯🇲"
+  },
+  {
+    "nom": "Japan",
+    "code": "JP",
+    "capitale": "Tokyo",
+    "region": "Asia",
+    "population": 125836021,
+    "superficie": 377930,
+    "drapeau": "🇯🇵"
+  },
+  {
+    "nom": "Jersey",
+    "code": "JE",
+    "capitale": "Saint Helier",
+    "region": "Europe",
+    "population": 100800,
+    "superficie": 116,
+    "drapeau": "🇯🇪"
+  },
+  {
+    "nom": "Jordan",
+    "code": "JO",
+    "capitale": "Amman",
+    "region": "Asia",
+    "population": 10203140,
+    "superficie": 89342,
+    "drapeau": "🇯🇴"
+  },
+  {
+    "nom": "Kazakhstan",
+    "code": "KZ",
+    "capitale": "Nur-Sultan",
+    "region": "Asia",
+    "population": 18754440,
+    "superficie": 2724900,
+    "drapeau": "🇰🇿"
+  },
+  {
+    "nom": "Kenya",
+    "code": "KE",
+    "capitale": "Nairobi",
+    "region": "Africa",
+    "population": 53771300,
+    "superficie": 580367,
+    "drapeau": "🇰🇪"
+  },
+  {
+    "nom": "Kiribati",
+    "code": "KI",
+    "capitale": "South Tarawa",
+    "region": "Oceania",
+    "population": 119446,
+    "superficie": 811,
+    "drapeau": "🇰🇮"
+  },
+  {
+    "nom": "Kuwait",
+    "code": "KW",
+    "capitale": "Kuwait City",
+    "region": "Asia",
+    "population": 4270563,
+    "superficie": 17818,
+    "drapeau": "🇰🇼"
+  },
+  {
+    "nom": "Kyrgyzstan",
+    "code": "KG",
+    "capitale": "Bishkek",
+    "region": "Asia",
+    "population": 6591600,
+    "superficie": 199951,
+    "drapeau": "🇰🇬"
+  },
+  {
+    "nom": "Lao People's Democratic Republic",
+    "code": "LA",
+    "capitale": "Vientiane",
+    "region": "Asia",
+    "population": 7275556,
+    "superficie": 236800,
+    "drapeau": "🇱🇦"
+  },
+  {
+    "nom": "Latvia",
+    "code": "LV",
+    "capitale": "Riga",
+    "region": "Europe",
+    "population": 1901548,
+    "superficie": 64559,
+    "drapeau": "🇱🇻"
+  },
+  {
+    "nom": "Lebanon",
+    "code": "LB",
+    "capitale": "Beirut",
+    "region": "Asia",
+    "population": 6825442,
+    "superficie": 10452,
+    "drapeau": "🇱🇧"
+  },
+  {
+    "nom": "Lesotho",
+    "code": "LS",
+    "capitale": "Maseru",
+    "region": "Africa",
+    "population": 2142252,
+    "superficie": 30355,
+    "drapeau": "🇱🇸"
+  },
+  {
+    "nom": "Liberia",
+    "code": "LR",
+    "capitale": "Monrovia",
+    "region": "Africa",
+    "population": 5057677,
+    "superficie": 111369,
+    "drapeau": "🇱🇷"
+  },
+  {
+    "nom": "Libya",
+    "code": "LY",
+    "capitale": "Tripoli",
+    "region": "Africa",
+    "population": 6871287,
+    "superficie": 1759540,
+    "drapeau": "🇱🇾"
+  },
+  {
+    "nom": "Liechtenstein",
+    "code": "LI",
+    "capitale": "Vaduz",
+    "region": "Europe",
+    "population": 38137,
+    "superficie": 160,
+    "drapeau": "🇱🇮"
+  },
+  {
+    "nom": "Lithuania",
+    "code": "LT",
+    "capitale": "Vilnius",
+    "region": "Europe",
+    "population": 2794700,
+    "superficie": 65300,
+    "drapeau": "🇱🇹"
+  },
+  {
+    "nom": "Luxembourg",
+    "code": "LU",
+    "capitale": "Luxembourg",
+    "region": "Europe",
+    "population": 632275,
+    "superficie": 2586,
+    "drapeau": "🇱🇺"
+  },
+  {
+    "nom": "Macao",
+    "code": "MO",
+    "capitale": "Inconnu",
+    "region": "Asia",
+    "population": 649342,
+    "superficie": 30,
+    "drapeau": "🇲🇴"
+  },
+  {
+    "nom": "North Macedonia",
+    "code": "MK",
+    "capitale": "Skopje",
+    "region": "Europe",
+    "population": 2083380,
+    "superficie": 25713,
+    "drapeau": "🇲🇰"
+  },
+  {
+    "nom": "Madagascar",
+    "code": "MG",
+    "capitale": "Antananarivo",
+    "region": "Africa",
+    "population": 27691019,
+    "superficie": 587041,
+    "drapeau": "🇲🇬"
+  },
+  {
+    "nom": "Malawi",
+    "code": "MW",
+    "capitale": "Lilongwe",
+    "region": "Africa",
+    "population": 19129955,
+    "superficie": 118484,
+    "drapeau": "🇲🇼"
+  },
+  {
+    "nom": "Malaysia",
+    "code": "MY",
+    "capitale": "Kuala Lumpur",
+    "region": "Asia",
+    "population": 32365998,
+    "superficie": 330803,
+    "drapeau": "🇲🇾"
+  },
+  {
+    "nom": "Maldives",
+    "code": "MV",
+    "capitale": "Malé",
+    "region": "Asia",
+    "population": 540542,
+    "superficie": 300,
+    "drapeau": "🇲🇻"
+  },
+  {
+    "nom": "Mali",
+    "code": "ML",
+    "capitale": "Bamako",
+    "region": "Africa",
+    "population": 20250834,
+    "superficie": 1240192,
+    "drapeau": "🇲🇱"
+  },
+  {
+    "nom": "Malta",
+    "code": "MT",
+    "capitale": "Valletta",
+    "region": "Europe",
+    "population": 525285,
+    "superficie": 316,
+    "drapeau": "🇲🇹"
+  },
+  {
+    "nom": "Marshall Islands",
+    "code": "MH",
+    "capitale": "Majuro",
+    "region": "Oceania",
+    "population": 59194,
+    "superficie": 181,
+    "drapeau": "🇲🇭"
+  },
+  {
+    "nom": "Martinique",
+    "code": "MQ",
+    "capitale": "Fort-de-France",
+    "region": "Americas",
+    "population": 378243,
+    "superficie": 0,
+    "drapeau": "🇲🇶"
+  },
+  {
+    "nom": "Mauritania",
+    "code": "MR",
+    "capitale": "Nouakchott",
+    "region": "Africa",
+    "population": 4649660,
+    "superficie": 1030700,
+    "drapeau": "🇲🇷"
+  },
+  {
+    "nom": "Mauritius",
+    "code": "MU",
+    "capitale": "Port Louis",
+    "region": "Africa",
+    "population": 1265740,
+    "superficie": 2040,
+    "drapeau": "🇲🇺"
+  },
+  {
+    "nom": "Mayotte",
+    "code": "YT",
+    "capitale": "Mamoudzou",
+    "region": "Africa",
+    "population": 226915,
+    "superficie": 0,
+    "drapeau": "🇾🇹"
+  },
+  {
+    "nom": "Mexico",
+    "code": "MX",
+    "capitale": "Mexico City",
+    "region": "Americas",
+    "population": 128932753,
+    "superficie": 1964375,
+    "drapeau": "🇲🇽"
+  },
+  {
+    "nom": "Micronesia (Federated States of)",
+    "code": "FM",
+    "capitale": "Palikir",
+    "region": "Oceania",
+    "population": 115021,
+    "superficie": 702,
+    "drapeau": "🇫🇲"
+  },
+  {
+    "nom": "Moldova (Republic of)",
+    "code": "MD",
+    "capitale": "Chișinău",
+    "region": "Europe",
+    "population": 2617820,
+    "superficie": 33846,
+    "drapeau": "🇲🇩"
+  },
+  {
+    "nom": "Monaco",
+    "code": "MC",
+    "capitale": "Monaco",
+    "region": "Europe",
+    "population": 39244,
+    "superficie": 2.02,
+    "drapeau": "🇲🇨"
+  },
+  {
+    "nom": "Mongolia",
+    "code": "MN",
+    "capitale": "Ulan Bator",
+    "region": "Asia",
+    "population": 3278292,
+    "superficie": 1564110,
+    "drapeau": "🇲🇳"
+  },
+  {
+    "nom": "Montenegro",
+    "code": "ME",
+    "capitale": "Podgorica",
+    "region": "Europe",
+    "population": 621718,
+    "superficie": 13812,
+    "drapeau": "🇲🇪"
+  },
+  {
+    "nom": "Montserrat",
+    "code": "MS",
+    "capitale": "Plymouth",
+    "region": "Americas",
+    "population": 4922,
+    "superficie": 102,
+    "drapeau": "🇲🇸"
+  },
+  {
+    "nom": "Morocco",
+    "code": "MA",
+    "capitale": "Rabat",
+    "region": "Africa",
+    "population": 36910558,
+    "superficie": 446550,
+    "drapeau": "🇲🇦"
+  },
+  {
+    "nom": "Mozambique",
+    "code": "MZ",
+    "capitale": "Maputo",
+    "region": "Africa",
+    "population": 31255435,
+    "superficie": 801590,
+    "drapeau": "🇲🇿"
+  },
+  {
+    "nom": "Myanmar",
+    "code": "MM",
+    "capitale": "Naypyidaw",
+    "region": "Asia",
+    "population": 54409794,
+    "superficie": 676578,
+    "drapeau": "🇲🇲"
+  },
+  {
+    "nom": "Namibia",
+    "code": "NA",
+    "capitale": "Windhoek",
+    "region": "Africa",
+    "population": 2540916,
+    "superficie": 825615,
+    "drapeau": "🇳🇦"
+  },
+  {
+    "nom": "Nauru",
+    "code": "NR",
+    "capitale": "Yaren",
+    "region": "Oceania",
+    "population": 10834,
+    "superficie": 21,
+    "drapeau": "🇳🇷"
+  },
+  {
+    "nom": "Nepal",
+    "code": "NP",
+    "capitale": "Kathmandu",
+    "region": "Asia",
+    "population": 29136808,
+    "superficie": 147181,
+    "drapeau": "🇳🇵"
+  },
+  {
+    "nom": "Netherlands",
+    "code": "NL",
+    "capitale": "Amsterdam",
+    "region": "Europe",
+    "population": 17441139,
+    "superficie": 41850,
+    "drapeau": "🇳🇱"
+  },
+  {
+    "nom": "New Caledonia",
+    "code": "NC",
+    "capitale": "Nouméa",
+    "region": "Oceania",
+    "population": 271960,
+    "superficie": 18575,
+    "drapeau": "🇳🇨"
+  },
+  {
+    "nom": "New Zealand",
+    "code": "NZ",
+    "capitale": "Wellington",
+    "region": "Oceania",
+    "population": 5084300,
+    "superficie": 270467,
+    "drapeau": "🇳🇿"
+  },
+  {
+    "nom": "Nicaragua",
+    "code": "NI",
+    "capitale": "Managua",
+    "region": "Americas",
+    "population": 6624554,
+    "superficie": 130373,
+    "drapeau": "🇳🇮"
+  },
+  {
+    "nom": "Niger",
+    "code": "NE",
+    "capitale": "Niamey",
+    "region": "Africa",
+    "population": 24206636,
+    "superficie": 1267000,
+    "drapeau": "🇳🇪"
+  },
+  {
+    "nom": "Nigeria",
+    "code": "NG",
+    "capitale": "Abuja",
+    "region": "Africa",
+    "population": 206139587,
+    "superficie": 923768,
+    "drapeau": "🇳🇬"
+  },
+  {
+    "nom": "Niue",
+    "code": "NU",
+    "capitale": "Alofi",
+    "region": "Oceania",
+    "population": 1470,
+    "superficie": 260,
+    "drapeau": "🇳🇺"
+  },
+  {
+    "nom": "Norfolk Island",
+    "code": "NF",
+    "capitale": "Kingston",
+    "region": "Oceania",
+    "population": 2302,
+    "superficie": 36,
+    "drapeau": "🇳🇫"
+  },
+  {
+    "nom": "Korea (Democratic People's Republic of)",
+    "code": "KP",
+    "capitale": "Pyongyang",
+    "region": "Asia",
+    "population": 25778815,
+    "superficie": 120538,
+    "drapeau": "🇰🇵"
+  },
+  {
+    "nom": "Northern Mariana Islands",
+    "code": "MP",
+    "capitale": "Saipan",
+    "region": "Oceania",
+    "population": 57557,
+    "superficie": 464,
+    "drapeau": "🇲🇵"
+  },
+  {
+    "nom": "Norway",
+    "code": "NO",
+    "capitale": "Oslo",
+    "region": "Europe",
+    "population": 5379475,
+    "superficie": 323802,
+    "drapeau": "🇳🇴"
+  },
+  {
+    "nom": "Oman",
+    "code": "OM",
+    "capitale": "Muscat",
+    "region": "Asia",
+    "population": 5106622,
+    "superficie": 309500,
+    "drapeau": "🇴🇲"
+  },
+  {
+    "nom": "Pakistan",
+    "code": "PK",
+    "capitale": "Islamabad",
+    "region": "Asia",
+    "population": 220892331,
+    "superficie": 881912,
+    "drapeau": "🇵🇰"
+  },
+  {
+    "nom": "Palau",
+    "code": "PW",
+    "capitale": "Ngerulmud",
+    "region": "Oceania",
+    "population": 18092,
+    "superficie": 459,
+    "drapeau": "🇵🇼"
+  },
+  {
+    "nom": "Palestine, State of",
+    "code": "PS",
+    "capitale": "Ramallah",
+    "region": "Asia",
+    "population": 4803269,
+    "superficie": 0,
+    "drapeau": "🇵🇸"
+  },
+  {
+    "nom": "Panama",
+    "code": "PA",
+    "capitale": "Panama City",
+    "region": "Americas",
+    "population": 4314768,
+    "superficie": 75417,
+    "drapeau": "🇵🇦"
+  },
+  {
+    "nom": "Papua New Guinea",
+    "code": "PG",
+    "capitale": "Port Moresby",
+    "region": "Oceania",
+    "population": 8947027,
+    "superficie": 462840,
+    "drapeau": "🇵🇬"
+  },
+  {
+    "nom": "Paraguay",
+    "code": "PY",
+    "capitale": "Asunción",
+    "region": "Americas",
+    "population": 7132530,
+    "superficie": 406752,
+    "drapeau": "🇵🇾"
+  },
+  {
+    "nom": "Peru",
+    "code": "PE",
+    "capitale": "Lima",
+    "region": "Americas",
+    "population": 32971846,
+    "superficie": 1285216,
+    "drapeau": "🇵🇪"
+  },
+  {
+    "nom": "Philippines",
+    "code": "PH",
+    "capitale": "Manila",
+    "region": "Asia",
+    "population": 109581085,
+    "superficie": 342353,
+    "drapeau": "🇵🇭"
+  },
+  {
+    "nom": "Pitcairn",
+    "code": "PN",
+    "capitale": "Adamstown",
+    "region": "Oceania",
+    "population": 56,
+    "superficie": 47,
+    "drapeau": "🇵🇳"
+  },
+  {
+    "nom": "Poland",
+    "code": "PL",
+    "capitale": "Warsaw",
+    "region": "Europe",
+    "population": 37950802,
+    "superficie": 312679,
+    "drapeau": "🇵🇱"
+  },
+  {
+    "nom": "Portugal",
+    "code": "PT",
+    "capitale": "Lisbon",
+    "region": "Europe",
+    "population": 10305564,
+    "superficie": 92090,
+    "drapeau": "🇵🇹"
+  },
+  {
+    "nom": "Puerto Rico",
+    "code": "PR",
+    "capitale": "San Juan",
+    "region": "Americas",
+    "population": 3194034,
+    "superficie": 8870,
+    "drapeau": "🇵🇷"
+  },
+  {
+    "nom": "Qatar",
+    "code": "QA",
+    "capitale": "Doha",
+    "region": "Asia",
+    "population": 2881060,
+    "superficie": 11586,
+    "drapeau": "🇶🇦"
+  },
+  {
+    "nom": "Republic of Kosovo",
+    "code": "XK",
+    "capitale": "Pristina",
+    "region": "Europe",
+    "population": 1775378,
+    "superficie": 10908,
+    "drapeau": "🇽🇰"
+  },
+  {
+    "nom": "Réunion",
+    "code": "RE",
+    "capitale": "Saint-Denis",
+    "region": "Africa",
+    "population": 840974,
+    "superficie": 0,
+    "drapeau": "🇷🇪"
+  },
+  {
+    "nom": "Romania",
+    "code": "RO",
+    "capitale": "Bucharest",
+    "region": "Europe",
+    "population": 19286123,
+    "superficie": 238391,
+    "drapeau": "🇷🇴"
+  },
+  {
+    "nom": "Russian Federation",
+    "code": "RU",
+    "capitale": "Moscow",
+    "region": "Europe",
+    "population": 144104080,
+    "superficie": 17124442,
+    "drapeau": "🇷🇺"
+  },
+  {
+    "nom": "Rwanda",
+    "code": "RW",
+    "capitale": "Kigali",
+    "region": "Africa",
+    "population": 12952209,
+    "superficie": 26338,
+    "drapeau": "🇷🇼"
+  },
+  {
+    "nom": "Saint Barthélemy",
+    "code": "BL",
+    "capitale": "Gustavia",
+    "region": "Americas",
+    "population": 9417,
+    "superficie": 21,
+    "drapeau": "🇧🇱"
+  },
+  {
+    "nom": "Saint Helena, Ascension and Tristan da Cunha",
+    "code": "SH",
+    "capitale": "Jamestown",
+    "region": "Africa",
+    "population": 4255,
+    "superficie": 0,
+    "drapeau": "🇸🇭"
+  },
+  {
+    "nom": "Saint Kitts and Nevis",
+    "code": "KN",
+    "capitale": "Basseterre",
+    "region": "Americas",
+    "population": 53192,
+    "superficie": 261,
+    "drapeau": "🇰🇳"
+  },
+  {
+    "nom": "Saint Lucia",
+    "code": "LC",
+    "capitale": "Castries",
+    "region": "Americas",
+    "population": 183629,
+    "superficie": 616,
+    "drapeau": "🇱🇨"
+  },
+  {
+    "nom": "Saint Martin (French part)",
+    "code": "MF",
+    "capitale": "Marigot",
+    "region": "Americas",
+    "population": 38659,
+    "superficie": 53,
+    "drapeau": "🇲🇫"
+  },
+  {
+    "nom": "Saint Pierre and Miquelon",
+    "code": "PM",
+    "capitale": "Saint-Pierre",
+    "region": "Americas",
+    "population": 6069,
+    "superficie": 242,
+    "drapeau": "🇵🇲"
+  },
+  {
+    "nom": "Saint Vincent and the Grenadines",
+    "code": "VC",
+    "capitale": "Kingstown",
+    "region": "Americas",
+    "population": 110947,
+    "superficie": 389,
+    "drapeau": "🇻🇨"
+  },
+  {
+    "nom": "Samoa",
+    "code": "WS",
+    "capitale": "Apia",
+    "region": "Oceania",
+    "population": 198410,
+    "superficie": 2842,
+    "drapeau": "🇼🇸"
+  },
+  {
+    "nom": "San Marino",
+    "code": "SM",
+    "capitale": "City of San Marino",
+    "region": "Europe",
+    "population": 33938,
+    "superficie": 61,
+    "drapeau": "🇸🇲"
+  },
+  {
+    "nom": "Sao Tome and Principe",
+    "code": "ST",
+    "capitale": "São Tomé",
+    "region": "Africa",
+    "population": 219161,
+    "superficie": 964,
+    "drapeau": "🇸🇹"
+  },
+  {
+    "nom": "Saudi Arabia",
+    "code": "SA",
+    "capitale": "Riyadh",
+    "region": "Asia",
+    "population": 34813867,
+    "superficie": 2149690,
+    "drapeau": "🇸🇦"
+  },
+  {
+    "nom": "Singapore",
+    "code": "SG",
+    "capitale": "Singapore",
+    "region": "Asia",
+    "population": 5685807,
+    "superficie": 710,
+    "drapeau": "🇸🇬"
+  },
+  {
+    "nom": "Senegal",
+    "code": "SN",
+    "capitale": "Dakar",
+    "region": "Africa",
+    "population": 16743930,
+    "superficie": 196722,
+    "drapeau": "🇸🇳"
+  },
+  {
+    "nom": "Serbia",
+    "code": "RS",
+    "capitale": "Belgrade",
+    "region": "Europe",
+    "population": 6908224,
+    "superficie": 88361,
+    "drapeau": "🇷🇸"
+  },
+  {
+    "nom": "Seychelles",
+    "code": "SC",
+    "capitale": "Victoria",
+    "region": "Africa",
+    "population": 98462,
+    "superficie": 452,
+    "drapeau": "🇸🇨"
+  },
+  {
+    "nom": "Sierra Leone",
+    "code": "SL",
+    "capitale": "Freetown",
+    "region": "Africa",
+    "population": 7976985,
+    "superficie": 71740,
+    "drapeau": "🇸🇱"
+  },
+  {
+    "nom": "Sint Maarten (Dutch part)",
+    "code": "SX",
+    "capitale": "Philipsburg",
+    "region": "Americas",
+    "population": 40812,
+    "superficie": 34,
+    "drapeau": "🇸🇽"
+  },
+  {
+    "nom": "Slovakia",
+    "code": "SK",
+    "capitale": "Bratislava",
+    "region": "Europe",
+    "population": 5458827,
+    "superficie": 49037,
+    "drapeau": "🇸🇰"
+  },
+  {
+    "nom": "Slovenia",
+    "code": "SI",
+    "capitale": "Ljubljana",
+    "region": "Europe",
+    "population": 2100126,
+    "superficie": 20273,
+    "drapeau": "🇸🇮"
+  },
+  {
+    "nom": "Solomon Islands",
+    "code": "SB",
+    "capitale": "Honiara",
+    "region": "Oceania",
+    "population": 686878,
+    "superficie": 28896,
+    "drapeau": "🇸🇧"
+  },
+  {
+    "nom": "Somalia",
+    "code": "SO",
+    "capitale": "Mogadishu",
+    "region": "Africa",
+    "population": 15893219,
+    "superficie": 637657,
+    "drapeau": "🇸🇴"
+  },
+  {
+    "nom": "South Africa",
+    "code": "ZA",
+    "capitale": "Pretoria",
+    "region": "Africa",
+    "population": 59308690,
+    "superficie": 1221037,
+    "drapeau": "🇿🇦"
+  },
+  {
+    "nom": "South Georgia and the South Sandwich Islands",
+    "code": "GS",
+    "capitale": "King Edward Point",
+    "region": "Americas",
+    "population": 30,
+    "superficie": 0,
+    "drapeau": "🇬🇸"
+  },
+  {
+    "nom": "Korea (Republic of)",
+    "code": "KR",
+    "capitale": "Seoul",
+    "region": "Asia",
+    "population": 51780579,
+    "superficie": 100210,
+    "drapeau": "🇰🇷"
+  },
+  {
+    "nom": "Spain",
+    "code": "ES",
+    "capitale": "Madrid",
+    "region": "Europe",
+    "population": 47351567,
+    "superficie": 505992,
+    "drapeau": "🇪🇸"
+  },
+  {
+    "nom": "Sri Lanka",
+    "code": "LK",
+    "capitale": "Sri Jayawardenepura Kotte",
+    "region": "Asia",
+    "population": 21919000,
+    "superficie": 65610,
+    "drapeau": "🇱🇰"
+  },
+  {
+    "nom": "Sudan",
+    "code": "SD",
+    "capitale": "Khartoum",
+    "region": "Africa",
+    "population": 43849269,
+    "superficie": 1886068,
+    "drapeau": "🇸🇩"
+  },
+  {
+    "nom": "South Sudan",
+    "code": "SS",
+    "capitale": "Juba",
+    "region": "Africa",
+    "population": 11193729,
+    "superficie": 619745,
+    "drapeau": "🇸🇸"
+  },
+  {
+    "nom": "Suriname",
+    "code": "SR",
+    "capitale": "Paramaribo",
+    "region": "Americas",
+    "population": 586634,
+    "superficie": 163820,
+    "drapeau": "🇸🇷"
+  },
+  {
+    "nom": "Svalbard and Jan Mayen",
+    "code": "SJ",
+    "capitale": "Longyearbyen",
+    "region": "Europe",
+    "population": 2562,
+    "superficie": 0,
+    "drapeau": "🇸🇯"
+  },
+  {
+    "nom": "Swaziland",
+    "code": "SZ",
+    "capitale": "Mbabane",
+    "region": "Africa",
+    "population": 1160164,
+    "superficie": 17364,
+    "drapeau": "🇸🇿"
+  },
+  {
+    "nom": "Sweden",
+    "code": "SE",
+    "capitale": "Stockholm",
+    "region": "Europe",
+    "population": 10353442,
+    "superficie": 450295,
+    "drapeau": "🇸🇪"
+  },
+  {
+    "nom": "Switzerland",
+    "code": "CH",
+    "capitale": "Bern",
+    "region": "Europe",
+    "population": 8636896,
+    "superficie": 41284,
+    "drapeau": "🇨🇭"
+  },
+  {
+    "nom": "Syrian Arab Republic",
+    "code": "SY",
+    "capitale": "Damascus",
+    "region": "Asia",
+    "population": 17500657,
+    "superficie": 185180,
+    "drapeau": "🇸🇾"
+  },
+  {
+    "nom": "Taiwan",
+    "code": "TW",
+    "capitale": "Taipei",
+    "region": "Asia",
+    "population": 23503349,
+    "superficie": 36193,
+    "drapeau": "🇹🇼"
+  },
+  {
+    "nom": "Tajikistan",
+    "code": "TJ",
+    "capitale": "Dushanbe",
+    "region": "Asia",
+    "population": 9537642,
+    "superficie": 143100,
+    "drapeau": "🇹🇯"
+  },
+  {
+    "nom": "Tanzania, United Republic of",
+    "code": "TZ",
+    "capitale": "Dodoma",
+    "region": "Africa",
+    "population": 59734213,
+    "superficie": 945087,
+    "drapeau": "🇹🇿"
+  },
+  {
+    "nom": "Thailand",
+    "code": "TH",
+    "capitale": "Bangkok",
+    "region": "Asia",
+    "population": 69799978,
+    "superficie": 513120,
+    "drapeau": "🇹🇭"
+  },
+  {
+    "nom": "Timor-Leste",
+    "code": "TL",
+    "capitale": "Dili",
+    "region": "Asia",
+    "population": 1318442,
+    "superficie": 14874,
+    "drapeau": "🇹🇱"
+  },
+  {
+    "nom": "Togo",
+    "code": "TG",
+    "capitale": "Lomé",
+    "region": "Africa",
+    "population": 8278737,
+    "superficie": 56785,
+    "drapeau": "🇹🇬"
+  },
+  {
+    "nom": "Tokelau",
+    "code": "TK",
+    "capitale": "Fakaofo",
+    "region": "Oceania",
+    "population": 1411,
+    "superficie": 12,
+    "drapeau": "🇹🇰"
+  },
+  {
+    "nom": "Tonga",
+    "code": "TO",
+    "capitale": "Nuku'alofa",
+    "region": "Oceania",
+    "population": 105697,
+    "superficie": 747,
+    "drapeau": "🇹🇴"
+  },
+  {
+    "nom": "Trinidad and Tobago",
+    "code": "TT",
+    "capitale": "Port of Spain",
+    "region": "Americas",
+    "population": 1399491,
+    "superficie": 5130,
+    "drapeau": "🇹🇹"
+  },
+  {
+    "nom": "Tunisia",
+    "code": "TN",
+    "capitale": "Tunis",
+    "region": "Africa",
+    "population": 11818618,
+    "superficie": 163610,
+    "drapeau": "🇹🇳"
+  },
+  {
+    "nom": "Turkey",
+    "code": "TR",
+    "capitale": "Ankara",
+    "region": "Asia",
+    "population": 84339067,
+    "superficie": 783562,
+    "drapeau": "🇹🇷"
+  },
+  {
+    "nom": "Turkmenistan",
+    "code": "TM",
+    "capitale": "Ashgabat",
+    "region": "Asia",
+    "population": 6031187,
+    "superficie": 488100,
+    "drapeau": "🇹🇲"
+  },
+  {
+    "nom": "Turks and Caicos Islands",
+    "code": "TC",
+    "capitale": "Cockburn Town",
+    "region": "Americas",
+    "population": 38718,
+    "superficie": 948,
+    "drapeau": "🇹🇨"
+  },
+  {
+    "nom": "Tuvalu",
+    "code": "TV",
+    "capitale": "Funafuti",
+    "region": "Oceania",
+    "population": 11792,
+    "superficie": 26,
+    "drapeau": "🇹🇻"
+  },
+  {
+    "nom": "Uganda",
+    "code": "UG",
+    "capitale": "Kampala",
+    "region": "Africa",
+    "population": 45741000,
+    "superficie": 241550,
+    "drapeau": "🇺🇬"
+  },
+  {
+    "nom": "Ukraine",
+    "code": "UA",
+    "capitale": "Kyiv",
+    "region": "Europe",
+    "population": 44134693,
+    "superficie": 603700,
+    "drapeau": "🇺🇦"
+  },
+  {
+    "nom": "United Arab Emirates",
+    "code": "AE",
+    "capitale": "Abu Dhabi",
+    "region": "Asia",
+    "population": 9890400,
+    "superficie": 83600,
+    "drapeau": "🇦🇪"
+  },
+  {
+    "nom": "United Kingdom of Great Britain and Northern Ireland",
+    "code": "GB",
+    "capitale": "London",
+    "region": "Europe",
+    "population": 67215293,
+    "superficie": 242900,
+    "drapeau": "🇬🇧"
+  },
+  {
+    "nom": "United States of America",
+    "code": "US",
+    "capitale": "Washington, D.C.",
+    "region": "Americas",
+    "population": 329484123,
+    "superficie": 9629091,
+    "drapeau": "🇺🇸"
+  },
+  {
+    "nom": "Uruguay",
+    "code": "UY",
+    "capitale": "Montevideo",
+    "region": "Americas",
+    "population": 3473727,
+    "superficie": 181034,
+    "drapeau": "🇺🇾"
+  },
+  {
+    "nom": "Uzbekistan",
+    "code": "UZ",
+    "capitale": "Tashkent",
+    "region": "Asia",
+    "population": 34232050,
+    "superficie": 447400,
+    "drapeau": "🇺🇿"
+  },
+  {
+    "nom": "Vanuatu",
+    "code": "VU",
+    "capitale": "Port Vila",
+    "region": "Oceania",
+    "population": 307150,
+    "superficie": 12189,
+    "drapeau": "🇻🇺"
+  },
+  {
+    "nom": "Venezuela (Bolivarian Republic of)",
+    "code": "VE",
+    "capitale": "Caracas",
+    "region": "Americas",
+    "population": 28435943,
+    "superficie": 916445,
+    "drapeau": "🇻🇪"
+  },
+  {
+    "nom": "Vietnam",
+    "code": "VN",
+    "capitale": "Hanoi",
+    "region": "Asia",
+    "population": 97338583,
+    "superficie": 331212,
+    "drapeau": "🇻🇳"
+  },
+  {
+    "nom": "Wallis and Futuna",
+    "code": "WF",
+    "capitale": "Mata-Utu",
+    "region": "Oceania",
+    "population": 11750,
+    "superficie": 142,
+    "drapeau": "🇼🇫"
+  },
+  {
+    "nom": "Western Sahara",
+    "code": "EH",
+    "capitale": "El Aaiún",
+    "region": "Africa",
+    "population": 510713,
+    "superficie": 266000,
+    "drapeau": "🇪🇭"
+  },
+  {
+    "nom": "Yemen",
+    "code": "YE",
+    "capitale": "Sana'a",
+    "region": "Asia",
+    "population": 29825968,
+    "superficie": 527968,
+    "drapeau": "🇾🇪"
+  },
+  {
+    "nom": "Zambia",
+    "code": "ZM",
+    "capitale": "Lusaka",
+    "region": "Africa",
+    "population": 18383956,
+    "superficie": 752618,
+    "drapeau": "🇿🇲"
+  },
+  {
+    "nom": "Zimbabwe",
+    "code": "ZW",
+    "capitale": "Harare",
+    "region": "Africa",
+    "population": 14862927,
+    "superficie": 390757,
+    "drapeau": "🇿🇼"
+  }
+]
