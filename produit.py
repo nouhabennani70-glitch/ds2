@@ -5,7 +5,7 @@ import donnees
 collection = donnees.charger()
 
 while True:
-    print (/n" **** GESTION DES PAYS ****")
+    print (" **** GESTION DES PAYS ****")
     print ("1) afficher les pays")
     print ("2) rechercher un pays")
     print ("3) ajouter un pays")
